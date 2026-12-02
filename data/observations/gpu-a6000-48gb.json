@@ -538,5 +538,26 @@
     "query_kind": "generic",
     "timestamp": "2026-11-27T16:33:25.491733+00:00",
     "notes": "RTX A6000 48GB + sane price"
+  },
+  {
+    "component_id": "gpu-a6000-48gb",
+    "component": "Future Heavy candidate \u2014 RTX A6000 48GB ECC",
+    "model": "Nvidia Quadro Rtx A6000 - 48gb - Gddr6 - 900-5g133-0300-000 - Tested &",
+    "condition": null,
+    "seller": "eBay - smartresale",
+    "delivery": "Free delivery",
+    "retailer": "ebay",
+    "price": 4499.99,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX A6000 48GB&prds=productid:17179282004121303570,headlineOfferDocid:17179282004121303570,imageDocid:7583101079197616466,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping",
+    "status": "verified",
+    "method": "serpapi_google_shopping",
+    "match_status": "strong",
+    "validation_version": "2.9",
+    "validation_reason": "RTX A6000 48GB + sane price",
+    "query_kind": "generic",
+    "timestamp": "2026-12-02T02:09:35.305193+00:00",
+    "notes": "RTX A6000 48GB + sane price"
   }
 ]

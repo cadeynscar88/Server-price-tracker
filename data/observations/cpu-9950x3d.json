@@ -1330,5 +1330,39 @@
     "query_kind": "retailer_fallback",
     "timestamp": "2026-11-27T16:33:25.491733+00:00",
     "notes": "exact 9950X3D + sane price"
+  },
+  {
+    "component_id": "cpu-9950x3d",
+    "component": "CPU \u2014 AMD Ryzen 9 9950X3D",
+    "model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "condition": null,
+    "seller": "Newegg.com",
+    "delivery": "Free delivery",
+    "retailer": "newegg",
+    "price": 583.55,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=AMD Ryzen 9 9950X3D&prds=catalogid:2741003527512259676,productid:16314624667684979506,headlineOfferDocid:12050573341815296071,imageDocid:7880194956031927057,rds:PC_12280504807335346691|PROD_PC_12280504807335346691,gpcid:12280504807335346691,mid:576462889425452749,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping",
+    "status": "verified",
+    "method": "serpapi_google_shopping",
+    "match_status": "strong",
+    "validation_version": "2.9",
+    "validation_reason": "exact 9950X3D + sane price",
+    "query_kind": "generic",
+    "timestamp": "2026-12-02T02:09:35.305193+00:00",
+    "notes": "exact 9950X3D + sane price"
+  },
+  {
+    "component_id": "cpu-9950x3d",
+    "component": "CPU \u2014 AMD Ryzen 9 9950X3D",
+    "model": "AMD Ryzen 9 9950X3D",
+    "retailer": "bestbuy",
+    "source_url": "https://www.bestbuy.com/site/searchpage.jsp?st=AMD+Ryzen+9+9950X3D",
+    "availability": "Unknown",
+    "status": "not_found",
+    "method": "serpapi_google_shopping",
+    "query_kind": "retailer_fallback",
+    "timestamp": "2026-12-02T02:09:35.305193+00:00",
+    "notes": "No matching result in retailer-specific fallback."
   }
 ]

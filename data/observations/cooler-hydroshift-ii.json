@@ -648,5 +648,26 @@
     "query_kind": "generic",
     "timestamp": "2026-11-27T16:33:25.491733+00:00",
     "notes": "price $54.99 outside sanity band $150-$450"
+  },
+  {
+    "component_id": "cooler-hydroshift-ii",
+    "component": "AIO \u2014 Lian Li HydroShift II OLED Curved 360TL White",
+    "model": "CPU Cooler Fan Heatsink for Intel LGA 1156 / 1155 / 775 / 1150 AMD AM4/FM2",
+    "condition": null,
+    "seller": "Newegg.com - Shenzhen Qiuyiyue Store",
+    "delivery": "Free delivery",
+    "retailer": "newegg",
+    "price": 14.99,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=Lian Li HydroShift II OLED Curved 360TL White HS2OLDC36TW&prds=catalogid:10003072178676465600,productid:12745751425627337688,headlineOfferDocid:16208441927243649613,imageDocid:3926512101840103159,rds:PC_2618620491838691833|PROD_PC_2618620491838691833,gpcid:2618620491838691833,mid:576462542884323481,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping",
+    "status": "rejected",
+    "method": "serpapi_google_shopping",
+    "match_status": "rejected",
+    "validation_version": "2.9",
+    "validation_reason": "price $14.99 outside sanity band $150-$450",
+    "query_kind": "generic",
+    "timestamp": "2026-12-02T02:09:35.305193+00:00",
+    "notes": "price $14.99 outside sanity band $150-$450"
   }
 ]
