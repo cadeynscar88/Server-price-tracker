@@ -580,5 +580,26 @@
     "query_kind": "generic",
     "timestamp": "2026-12-04T14:42:54.709870+00:00",
     "notes": "RTX A6000 48GB + sane price"
+  },
+  {
+    "component_id": "gpu-a6000-48gb",
+    "component": "Future Heavy candidate \u2014 RTX A6000 48GB ECC",
+    "model": "Shadow Rider Calyrex VMAX",
+    "condition": null,
+    "seller": "eBay - sunvalleygamingcom",
+    "delivery": null,
+    "retailer": "ebay",
+    "price": 2.34,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX A6000 48GB&prds=catalogid:8521157890561314328,productid:2419680902687307176,headlineOfferDocid:14975790925545287205,imageDocid:6659716852565524223,rds:PC_10927394374690878881|PROD_PC_10927394374690878881,gpcid:10927394374690878881,mid:576462768967678069,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping",
+    "status": "rejected",
+    "method": "serpapi_google_shopping",
+    "match_status": "rejected",
+    "validation_version": "2.9",
+    "validation_reason": "price $2.34 outside sanity band $1000-$8000",
+    "query_kind": "generic",
+    "timestamp": "2026-12-08T18:11:22.397893+00:00",
+    "notes": "price $2.34 outside sanity band $1000-$8000"
   }
 ]
