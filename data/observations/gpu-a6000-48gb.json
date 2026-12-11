@@ -601,5 +601,26 @@
     "query_kind": "generic",
     "timestamp": "2026-12-08T18:11:22.397893+00:00",
     "notes": "price $2.34 outside sanity band $1000-$8000"
+  },
+  {
+    "component_id": "gpu-a6000-48gb",
+    "component": "Future Heavy candidate \u2014 RTX A6000 48GB ECC",
+    "model": "Hp Nvidia Rtx A6000 48gb Gddr6 Workstation Graphics Card N23440-001",
+    "condition": null,
+    "seller": "eBay - reservertech",
+    "delivery": "Free delivery",
+    "retailer": "ebay",
+    "price": 4999.99,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX A6000 48GB&prds=productid:17597048203582036883,headlineOfferDocid:17597048203582036883,imageDocid:5755709027493017068,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping",
+    "status": "verified",
+    "method": "serpapi_google_shopping",
+    "match_status": "strong",
+    "validation_version": "2.9",
+    "validation_reason": "RTX A6000 48GB + sane price",
+    "query_kind": "generic",
+    "timestamp": "2026-12-11T23:19:37.111605+00:00",
+    "notes": "RTX A6000 48GB + sane price"
   }
 ]

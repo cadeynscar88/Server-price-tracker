@@ -941,5 +941,26 @@
     "query_kind": "generic",
     "timestamp": "2026-12-08T18:11:22.397893+00:00",
     "notes": "different model/variant"
+  },
+  {
+    "component_id": "gpu-pro5000-blackwell-48gb",
+    "component": "Future Heavy candidate \u2014 RTX PRO 5000 Blackwell 48GB ECC",
+    "model": "PNY NVIDIA RTX PRO 5000 Card",
+    "condition": null,
+    "seller": "Newegg.com",
+    "delivery": "Free delivery",
+    "retailer": "newegg",
+    "price": 7699.99,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX PRO 5000 Blackwell 48GB&prds=catalogid:677332877346088240,productid:12870500484002100902,headlineOfferDocid:7809095822283479025,imageDocid:10617118242016532653,rds:PC_1736591740200479443|PROD_PC_1736591740200479443,gpcid:1736591740200479443,mid:576462917676171495,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping",
+    "status": "rejected",
+    "method": "serpapi_google_shopping",
+    "match_status": "rejected",
+    "validation_version": "2.9",
+    "validation_reason": "different model/variant",
+    "query_kind": "generic",
+    "timestamp": "2026-12-11T23:19:37.111605+00:00",
+    "notes": "different model/variant"
   }
 ]

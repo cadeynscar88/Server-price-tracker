@@ -880,5 +880,26 @@
     "query_kind": "current_exact_target",
     "timestamp": "2026-12-04T14:43:04.413818+00:00",
     "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
+  },
+  {
+    "component_id": "aon-minisforum-n5-air-ryzen7-255",
+    "component": "Always-on candidate \u2014 MINISFORUM N5 AIR Ryzen 7 255",
+    "model": "MINISFORUM N5 Air NAS with AMD Ryzen 7 255, 2X SODIMM DDR5-5600MHz, 64GB SSD, 1xHDMI+2xUSB4 Outputs, 5X HDD Slot, M.2 2230/2280/22110/U.2 Slots, 5GbE+",
+    "condition": null,
+    "seller": "neweggbusiness.com",
+    "delivery": null,
+    "retailer": "newegg",
+    "price": 515.0,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=MINISFORUM N5 AIR Ryzen 7 255 NAS&prds=productid:1910329110617430831,headlineOfferDocid:1910329110617430831,imageDocid:17865634831707296296,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping; live retailer verification still required before purchase",
+    "status": "verified",
+    "method": "serpapi_current_targets",
+    "match_status": "strong",
+    "validation_version": "3.0",
+    "validation_reason": "Exact current-target matcher passed",
+    "query_kind": "current_exact_target",
+    "timestamp": "2026-12-11T23:19:56.132278+00:00",
+    "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
   }
 ]

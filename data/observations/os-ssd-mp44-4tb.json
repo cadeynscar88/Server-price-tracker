@@ -39,5 +39,26 @@
     "query_kind": "current_exact_target",
     "timestamp": "2026-10-23T11:32:39.786467+00:00",
     "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
+  },
+  {
+    "component_id": "os-ssd-mp44-4tb",
+    "component": "OS SSD \u2014 TeamGroup MP44 4TB TLC Gen4",
+    "model": "TM8FPW004T0C101 TEAMGROUP MP44 4TB PCIe 4.0 x4 NVMe M.2 2280 Solid State Drive",
+    "condition": null,
+    "seller": "SHI International",
+    "delivery": "Free delivery by Thu",
+    "retailer": "shi_international",
+    "price": 548.96,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=TeamGroup MP44 4TB TM8FPW004T0C101&prds=catalogid:10723823853466000732,productid:7203067539189928974,headlineOfferDocid:17207330938820829629,imageDocid:9749770786494771590,rds:PC_5000894051610015802|PROD_PC_5000894051610015802,gpcid:18113925192813784181,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping; live retailer verification still required before purchase",
+    "status": "verified",
+    "method": "serpapi_current_targets",
+    "match_status": "strong",
+    "validation_version": "3.0",
+    "validation_reason": "Exact current-target matcher passed",
+    "query_kind": "current_exact_target",
+    "timestamp": "2026-12-11T23:19:56.132278+00:00",
+    "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
   }
 ]
