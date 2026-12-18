@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T02:15:02.321425+00:00",
-  "last_check": "2026-12-16T02:14:12.870959+00:00",
+  "generated": "2026-12-18T12:35:15.145420+00:00",
+  "last_check": "2026-12-18T12:34:21.609058+00:00",
   "tracker_version": "3.0.0",
   "target_budget": 4000,
   "build_state_updated": "2026-09-11",
@@ -204,7 +204,7 @@
   },
   "component_price_stats": {
     "cpu-9950x3d": {
-      "n": 34,
+      "n": 36,
       "cur": 624.0,
       "curObs": {
         "component_id": "cpu-9950x3d",
@@ -212,7 +212,7 @@
         "model": "AMD Ryzen 9 9950X3D 16-Core Processor",
         "condition": null,
         "seller": "Best Buy",
-        "delivery": "Free delivery by Fri",
+        "delivery": "Free delivery by Wed",
         "retailer": "bestbuy",
         "price": 624.0,
         "currency": "USD",
@@ -224,12 +224,12 @@
         "validation_version": "2.9",
         "validation_reason": "exact 9950X3D + sane price",
         "query_kind": "generic",
-        "timestamp": "2026-12-16T02:14:12.870959+00:00",
+        "timestamp": "2026-12-18T12:34:21.609058+00:00",
         "notes": "exact 9950X3D + sane price"
       },
       "min": 583.55,
       "max": 748.99,
-      "avg": 668.1341176470588,
+      "avg": 667.7930555555555,
       "median": 699.0
     },
     "motherboard-taichi-white": null,
@@ -435,7 +435,7 @@
       "median": 47.42
     },
     "cable-asrock-full-white-kit": {
-      "n": 4,
+      "n": 5,
       "cur": 220.0,
       "curObs": {
         "component_id": "cable-asrock-full-white-kit",
@@ -455,12 +455,12 @@
         "validation_version": "3.0",
         "validation_reason": "Exact current-target matcher passed",
         "query_kind": "current_exact_target",
-        "timestamp": "2026-12-16T02:14:23.477932+00:00",
+        "timestamp": "2026-12-18T12:34:30.324752+00:00",
         "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
       },
       "min": 198.0,
       "max": 220.0,
-      "avg": 214.5,
+      "avg": 215.6,
       "median": 220.0
     },
     "cable-asrock-tempguard-white": {
@@ -574,8 +574,8 @@
       "median": 5319.05
     },
     "gpu-pro5000-blackwell-48gb": {
-      "n": 2,
-      "cur": 8199.99,
+      "n": 3,
+      "cur": 7999.99,
       "curObs": {
         "component_id": "gpu-pro5000-blackwell-48gb",
         "component": "Future Heavy candidate \u2014 RTX PRO 5000 Blackwell 48GB ECC",
@@ -584,9 +584,9 @@
         "seller": "Newegg.com",
         "delivery": "Free delivery",
         "retailer": "newegg",
-        "price": 8199.99,
+        "price": 7999.99,
         "currency": "USD",
-        "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX PRO 5000 Blackwell 48GB&prds=catalogid:8969104400372642493,productid:2486596053807070050,headlineOfferDocid:5996754876080746433,imageDocid:17760563498302149079,rds:PC_14231616631049309086|PROD_PC_14231616631049309086,gpcid:14231616631049309086,mid:576462917838329456,pvt:hg&hl=en&gl=us&udm=28",
+        "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX PRO 5000 Blackwell 48GB&prds=catalogid:8969104400372642493,productid:2486596053807070050,headlineOfferDocid:5996754876080746433,imageDocid:17760563498302149079,gpcid:14231616631049309086,mid:576462917838329456,pvt:hg&hl=en&gl=us&udm=28",
         "availability": "Shown in Google Shopping",
         "status": "verified",
         "method": "serpapi_google_shopping",
@@ -594,28 +594,28 @@
         "validation_version": "2.9",
         "validation_reason": "RTX PRO 5000 Blackwell 48GB + sane price",
         "query_kind": "generic",
-        "timestamp": "2026-12-16T02:14:12.870959+00:00",
+        "timestamp": "2026-12-18T12:34:21.609058+00:00",
         "notes": "RTX PRO 5000 Blackwell 48GB + sane price"
       },
       "min": 7299.99,
       "max": 8199.99,
-      "avg": 7749.99,
-      "median": 7749.99
+      "avg": 7833.323333333334,
+      "median": 7999.99
     },
     "gpu-a6000-48gb": {
-      "n": 26,
-      "cur": 4399.0,
+      "n": 27,
+      "cur": 3900.0,
       "curObs": {
         "component_id": "gpu-a6000-48gb",
         "component": "Future Heavy candidate \u2014 RTX A6000 48GB ECC",
-        "model": "Nvidia Rtx A6000 48gb Gddr6 Graphics Card",
+        "model": "Nvidia Quadro Rtx A6000 48gb Ram - Graphics Card - Display Ports Issue",
         "condition": null,
-        "seller": "eBay",
-        "delivery": "Free delivery",
+        "seller": "eBay - itsworthmore",
+        "delivery": "Free delivery by Thu",
         "retailer": "ebay",
-        "price": 4399.0,
+        "price": 3900.0,
         "currency": "USD",
-        "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX A6000 48GB&prds=productid:4743308669303611679,headlineOfferDocid:4743308669303611679,imageDocid:1548099216471899942,pvt:hg&hl=en&gl=us&udm=28",
+        "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX A6000 48GB&prds=productid:653095096121906976,headlineOfferDocid:653095096121906976,imageDocid:6067421375222874342,pvt:hg&hl=en&gl=us&udm=28",
         "availability": "Shown in Google Shopping",
         "status": "verified",
         "method": "serpapi_google_shopping",
@@ -623,16 +623,16 @@
         "validation_version": "2.9",
         "validation_reason": "RTX A6000 48GB + sane price",
         "query_kind": "generic",
-        "timestamp": "2026-12-16T02:14:12.870959+00:00",
+        "timestamp": "2026-12-18T12:34:21.609058+00:00",
         "notes": "RTX A6000 48GB + sane price"
       },
-      "min": 4117.07,
+      "min": 3900.0,
       "max": 7150.0,
-      "avg": 5465.178076923077,
-      "median": 4999.495
+      "avg": 5407.208518518519,
+      "median": 4999.0
     },
     "gpu-pro6000-blackwell-96gb": {
-      "n": 25,
+      "n": 27,
       "cur": 11025.8,
       "curObs": {
         "component_id": "gpu-pro6000-blackwell-96gb",
@@ -657,11 +657,11 @@
       },
       "min": 11025.8,
       "max": 15000.0,
-      "avg": 13499.872800000001,
+      "avg": 13590.622592592592,
       "median": 14799.99
     },
     "aon-minisforum-n5-ryzen7-255": {
-      "n": 12,
+      "n": 14,
       "cur": 649.99,
       "curObs": {
         "component_id": "aon-minisforum-n5-ryzen7-255",
@@ -685,12 +685,12 @@
         "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
       },
       "min": 429.0,
-      "max": 867.0,
-      "avg": 668.6125000000001,
+      "max": 1049.75,
+      "avg": 694.5064285714286,
       "median": 667.87
     },
     "aon-minisforum-n5-air-ryzen7-255": {
-      "n": 44,
+      "n": 45,
       "cur": 490.0,
       "curObs": {
         "component_id": "aon-minisforum-n5-air-ryzen7-255",
@@ -715,11 +715,11 @@
       },
       "min": 490.0,
       "max": 752.07,
-      "avg": 595.3247727272727,
+      "avg": 593.5397777777778,
       "median": 535.0
     },
     "aon-minisforum-n5-pro-hx370": {
-      "n": 41,
+      "n": 44,
       "cur": 830.0,
       "curObs": {
         "component_id": "aon-minisforum-n5-pro-hx370",
@@ -744,11 +744,11 @@
       },
       "min": 830.0,
       "max": 1879.0,
-      "avg": 1108.7014634146342,
+      "avg": 1128.4952272727273,
       "median": 994.0
     },
     "aon-ugreen-dxp4800-gt": {
-      "n": 40,
+      "n": 43,
       "cur": 527.99,
       "curObs": {
         "component_id": "aon-ugreen-dxp4800-gt",
@@ -773,11 +773,11 @@
       },
       "min": 475.99,
       "max": 921.6,
-      "avg": 658.34925,
+      "avg": 659.896511627907,
       "median": 659.99
     },
     "aon-ugreen-dxp4800-plus": {
-      "n": 60,
+      "n": 65,
       "cur": 407.28,
       "curObs": {
         "component_id": "aon-ugreen-dxp4800-plus",
@@ -802,11 +802,11 @@
       },
       "min": 407.28,
       "max": 973.95,
-      "avg": 694.8286666666667,
+      "avg": 697.7567692307692,
       "median": 656.99
     },
     "aon-ugreen-dxp4800-pro": {
-      "n": 51,
+      "n": 55,
       "cur": 550.0,
       "curObs": {
         "component_id": "aon-ugreen-dxp4800-pro",
@@ -818,7 +818,7 @@
         "retailer": "alibaba_com",
         "price": 550.0,
         "currency": "USD",
-        "source_url": "https://www.google.com/search?ibp=oshop&q=UGREEN NASync DXP4800 Pro&prds=productid:9262023664165284308,headlineOfferDocid:9262023664165284308,imageDocid:9439684893040418749,rds:PC_8395886594013601815|PROD_PC_8395886594013601815,pvt:hg&hl=en&gl=us&udm=28",
+        "source_url": "https://www.google.com/search?ibp=oshop&q=UGREEN NASync DXP4800 Pro&prds=productid:9262023664165284308,headlineOfferDocid:9262023664165284308,imageDocid:9439684893040418749,pvt:hg&hl=en&gl=us&udm=28",
         "availability": "Shown in Google Shopping; live retailer verification still required before purchase",
         "status": "verified",
         "method": "serpapi_current_targets",
@@ -826,13 +826,13 @@
         "validation_version": "3.0",
         "validation_reason": "Exact current-target matcher passed",
         "query_kind": "current_exact_target",
-        "timestamp": "2026-12-16T02:14:23.477932+00:00",
+        "timestamp": "2026-12-18T12:34:30.324752+00:00",
         "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
       },
       "min": 550.0,
       "max": 1299.99,
-      "avg": 789.1029411764706,
-      "median": 748.0
+      "avg": 778.3312727272728,
+      "median": 734.99
     },
     "aon-terramaster-f4-425-pro-n305": {
       "n": 11,
@@ -864,8 +864,8 @@
       "median": 594.99
     },
     "aon-terramaster-f4-425-pro-n350": {
-      "n": 24,
-      "cur": 699.99,
+      "n": 26,
+      "cur": 629.99,
       "curObs": {
         "component_id": "aon-terramaster-f4-425-pro-n350",
         "component": "Always-on candidate \u2014 TerraMaster F4-425 Pro N350",
@@ -874,7 +874,7 @@
         "seller": "TerraMaster Official Shop",
         "delivery": "Free delivery",
         "retailer": "terramaster_official_shop",
-        "price": 699.99,
+        "price": 629.99,
         "currency": "USD",
         "source_url": "https://www.google.com/search?ibp=oshop&q=TerraMaster F4-425 Pro N350&prds=catalogid:10138549988832149085,productid:8872446718343960296,headlineOfferDocid:10979779337994670631,imageDocid:6866884448007532509,gpcid:16387157358612560751,mid:576462563961535835,pvt:hg&hl=en&gl=us&udm=28",
         "availability": "Shown in Google Shopping; live retailer verification still required before purchase",
@@ -884,16 +884,16 @@
         "validation_version": "3.0",
         "validation_reason": "Exact current-target matcher passed",
         "query_kind": "current_exact_target",
-        "timestamp": "2026-12-16T02:14:23.477932+00:00",
+        "timestamp": "2026-12-18T12:34:30.324752+00:00",
         "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
       },
       "min": 559.99,
       "max": 799.99,
-      "avg": 733.9483333333334,
+      "avg": 732.49,
       "median": 799.99
     },
     "aon-asustor-as6804t": {
-      "n": 28,
+      "n": 29,
       "cur": 1054.8,
       "curObs": {
         "component_id": "aon-asustor-as6804t",
@@ -918,23 +918,23 @@
       },
       "min": 1054.8,
       "max": 1855.4,
-      "avg": 1534.8592857142855,
+      "avg": 1534.2775862068966,
       "median": 1517.99
     },
     "aon-qnap-ts464": {
-      "n": 78,
-      "cur": 639.0,
+      "n": 87,
+      "cur": 475.0,
       "curObs": {
         "component_id": "aon-qnap-ts464",
         "component": "Always-on candidate \u2014 QNAP TS-464",
-        "model": "QNAP TS-464-8G NAS",
+        "model": "QNAP TS-464-8G-US 4 Bay Desktop NAS Intel Quad-core Processor",
         "condition": null,
-        "seller": "B&H Photo-Video-Audio",
-        "delivery": "Free delivery by Thu",
-        "retailer": "bh",
-        "price": 639.0,
+        "seller": "eBay",
+        "delivery": "Free delivery",
+        "retailer": "ebay",
+        "price": 475.0,
         "currency": "USD",
-        "source_url": "https://www.google.com/search?ibp=oshop&q=QNAP TS-464 4-Bay NAS&prds=catalogid:12528242832456674759,productid:12283817139144939161,headlineOfferDocid:9153377318683794959,imageDocid:4474152608299097273,rds:PC_7157313612512057323|PROD_PC_7157313612512057323,gpcid:7157313612512057323,mid:576462915992439330,pvt:hg&hl=en&gl=us&udm=28",
+        "source_url": "https://www.google.com/search?ibp=oshop&q=QNAP TS-464 4-Bay NAS&prds=catalogid:2943668601042691949,productid:1023519205008156950,headlineOfferDocid:1130161674046358954,imageDocid:13090292947192161243,rds:PC_5236053637147918744|PROD_PC_5236053637147918744,gpcid:6280848284757408220,pvt:hg&hl=en&gl=us&udm=28",
         "availability": "Shown in Google Shopping; live retailer verification still required before purchase",
         "status": "verified",
         "method": "serpapi_current_targets",
@@ -942,13 +942,13 @@
         "validation_version": "3.0",
         "validation_reason": "Exact current-target matcher passed",
         "query_kind": "current_exact_target",
-        "timestamp": "2026-12-16T02:14:23.477932+00:00",
+        "timestamp": "2026-12-18T12:34:30.324752+00:00",
         "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
       },
-      "min": 511.2,
+      "min": 475.0,
       "max": 1088.52,
-      "avg": 866.5630769230769,
-      "median": 866.5699999999999
+      "avg": 859.6574712643678,
+      "median": 863.85
     }
   },
   "manual_price_crossover": [
