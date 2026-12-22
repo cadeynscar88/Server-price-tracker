@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T12:35:15.173589+00:00",
+  "generated_at": "2026-12-22T13:54:33.427276+00:00",
   "retailers": [
     {
       "id": "amazon",
       "name": "Amazon",
       "state": "yellow",
-      "status": "price is 104 days old",
+      "status": "price is 108 days old",
       "last_verified_at": "2026-09-04T21:30:00+00:00",
       "last_verified_price": 1959.99,
       "latest_check_status": "check_failed"
@@ -15,8 +15,8 @@
       "name": "Newegg",
       "state": "green",
       "status": "fresh trusted price",
-      "last_verified_at": "2026-12-18T12:34:30.324752+00:00",
-      "last_verified_price": 879.0,
+      "last_verified_at": "2026-12-22T13:53:30.513461+00:00",
+      "last_verified_price": 519.0,
       "latest_check_status": "verified"
     },
     {
@@ -33,7 +33,7 @@
       "name": "Best Buy",
       "state": "green",
       "status": "fresh trusted price",
-      "last_verified_at": "2026-12-18T12:34:30.324752+00:00",
+      "last_verified_at": "2026-12-22T13:53:30.513461+00:00",
       "last_verified_price": 1517.99,
       "latest_check_status": "verified"
     },
@@ -42,16 +42,16 @@
       "name": "B&H Photo",
       "state": "green",
       "status": "fresh trusted price",
-      "last_verified_at": "2026-12-16T02:14:23.477932+00:00",
+      "last_verified_at": "2026-12-22T13:53:30.513461+00:00",
       "last_verified_price": 649.99,
-      "latest_check_status": "rejected"
+      "latest_check_status": "verified"
     },
     {
       "id": "microcenter",
       "name": "Micro Center",
       "state": "green",
       "status": "fresh trusted price",
-      "last_verified_at": "2026-12-18T12:34:30.324752+00:00",
+      "last_verified_at": "2026-12-22T13:53:30.513461+00:00",
       "last_verified_price": 559.99,
       "latest_check_status": "verified"
     }
