@@ -60,5 +60,26 @@
     "query_kind": "current_exact_target",
     "timestamp": "2026-12-11T23:19:56.132278+00:00",
     "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
+  },
+  {
+    "component_id": "os-ssd-mp44-4tb",
+    "component": "OS SSD \u2014 TeamGroup MP44 4TB TLC Gen4",
+    "model": "TM8FPW004T0C101 Team Group MP44 4TB PCIe 4.0 x4 NVMe M.2 2280 Solid State Drive",
+    "condition": null,
+    "seller": "Solid Disk Direct",
+    "delivery": "Free delivery",
+    "retailer": "solid_disk_direct",
+    "price": 715.0,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=TeamGroup MP44 4TB TM8FPW004T0C101&prds=productid:11681159799578436656,headlineOfferDocid:11681159799578436656,imageDocid:15782375687011766452,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping; live retailer verification still required before purchase",
+    "status": "verified",
+    "method": "serpapi_current_targets",
+    "match_status": "strong",
+    "validation_version": "3.0",
+    "validation_reason": "Exact current-target matcher passed",
+    "query_kind": "current_exact_target",
+    "timestamp": "2026-12-25T13:37:07.938330+00:00",
+    "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
   }
 ]

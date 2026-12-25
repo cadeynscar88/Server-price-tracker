@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T13:54:33.400125+00:00",
-  "last_check": "2026-12-22T13:53:20.197352+00:00",
+  "generated": "2026-12-25T13:38:17.678745+00:00",
+  "last_check": "2026-12-25T13:36:53.266638+00:00",
   "tracker_version": "3.0.0",
   "target_budget": 4000,
   "build_state_updated": "2026-09-11",
@@ -204,7 +204,7 @@
   },
   "component_price_stats": {
     "cpu-9950x3d": {
-      "n": 38,
+      "n": 40,
       "cur": 624.0,
       "curObs": {
         "component_id": "cpu-9950x3d",
@@ -212,7 +212,7 @@
         "model": "AMD Ryzen 9 9950X3D 16-Core Processor",
         "condition": null,
         "seller": "Best Buy",
-        "delivery": "Free delivery by Thu",
+        "delivery": "Free delivery by Sun",
         "retailer": "bestbuy",
         "price": 624.0,
         "currency": "USD",
@@ -224,12 +224,12 @@
         "validation_version": "2.9",
         "validation_reason": "exact 9950X3D + sane price",
         "query_kind": "retailer_fallback",
-        "timestamp": "2026-12-22T13:53:20.197352+00:00",
+        "timestamp": "2026-12-25T13:36:53.266638+00:00",
         "notes": "exact 9950X3D + sane price"
       },
       "min": 583.55,
       "max": 748.99,
-      "avg": 667.4878947368421,
+      "avg": 667.21325,
       "median": 699.0
     },
     "motherboard-taichi-white": null,
@@ -521,7 +521,7 @@
       "median": 340.15
     },
     "os-ssd-mp44-4tb": {
-      "n": 3,
+      "n": 4,
       "cur": 516.66,
       "curObs": {
         "component_id": "os-ssd-mp44-4tb",
@@ -544,9 +544,9 @@
         "notes": "Current 4TB OS/application candidate baseline."
       },
       "min": 516.66,
-      "max": 589.76,
-      "avg": 551.7933333333334,
-      "median": 548.96
+      "max": 715.0,
+      "avg": 592.595,
+      "median": 569.36
     },
     "gpu-5090": {
       "n": 7,
@@ -603,19 +603,19 @@
       "median": 7999.99
     },
     "gpu-a6000-48gb": {
-      "n": 28,
-      "cur": 3900.0,
+      "n": 29,
+      "cur": 4979.99,
       "curObs": {
         "component_id": "gpu-a6000-48gb",
         "component": "Future Heavy candidate \u2014 RTX A6000 48GB ECC",
-        "model": "Nvidia Quadro Rtx A6000 48gb Ram - Graphics Card - Display Ports Issue",
+        "model": "Nvidia Rtx A6000 48gb Gddr6 Ecc Professional Workstation Graphics Card",
         "condition": null,
-        "seller": "eBay - itsworthmore",
+        "seller": "eBay - buyrefurbished",
         "delivery": "Free delivery",
         "retailer": "ebay",
-        "price": 3900.0,
+        "price": 4979.99,
         "currency": "USD",
-        "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX A6000 48GB&prds=productid:653095096121906976,headlineOfferDocid:653095096121906976,imageDocid:6067421375222874342,pvt:hg&hl=en&gl=us&udm=28",
+        "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX A6000 48GB&prds=productid:7061030721552526924,headlineOfferDocid:7061030721552526924,imageDocid:7236617868561092779,pvt:hg&hl=en&gl=us&udm=28",
         "availability": "Shown in Google Shopping",
         "status": "verified",
         "method": "serpapi_google_shopping",
@@ -623,16 +623,16 @@
         "validation_version": "2.9",
         "validation_reason": "RTX A6000 48GB + sane price",
         "query_kind": "generic",
-        "timestamp": "2026-12-22T13:53:20.197352+00:00",
+        "timestamp": "2026-12-25T13:36:53.266638+00:00",
         "notes": "RTX A6000 48GB + sane price"
       },
       "min": 3900.0,
       "max": 7150.0,
-      "avg": 5353.379642857143,
-      "median": 4949.5
+      "avg": 5340.504137931034,
+      "median": 4979.99
     },
     "gpu-pro6000-blackwell-96gb": {
-      "n": 28,
+      "n": 30,
       "cur": 11025.8,
       "curObs": {
         "component_id": "gpu-pro6000-blackwell-96gb",
@@ -657,11 +657,11 @@
       },
       "min": 11025.8,
       "max": 15000.0,
-      "avg": 13640.957142857142,
+      "avg": 13731.526333333333,
       "median": 14799.99
     },
     "aon-minisforum-n5-ryzen7-255": {
-      "n": 16,
+      "n": 17,
       "cur": 649.99,
       "curObs": {
         "component_id": "aon-minisforum-n5-ryzen7-255",
@@ -686,11 +686,11 @@
       },
       "min": 429.0,
       "max": 1049.75,
-      "avg": 713.926875,
+      "avg": 710.1658823529411,
       "median": 667.87
     },
     "aon-minisforum-n5-air-ryzen7-255": {
-      "n": 46,
+      "n": 47,
       "cur": 490.0,
       "curObs": {
         "component_id": "aon-minisforum-n5-air-ryzen7-255",
@@ -715,11 +715,11 @@
       },
       "min": 490.0,
       "max": 752.07,
-      "avg": 591.919347826087,
+      "avg": 590.2827659574468,
       "median": 535.0
     },
     "aon-minisforum-n5-pro-hx370": {
-      "n": 47,
+      "n": 50,
       "cur": 830.0,
       "curObs": {
         "component_id": "aon-minisforum-n5-pro-hx370",
@@ -744,11 +744,11 @@
       },
       "min": 830.0,
       "max": 1879.0,
-      "avg": 1137.6974468085107,
+      "avg": 1153.3762,
       "median": 994.0
     },
     "aon-ugreen-dxp4800-gt": {
-      "n": 47,
+      "n": 51,
       "cur": 527.99,
       "curObs": {
         "component_id": "aon-ugreen-dxp4800-gt",
@@ -773,11 +773,11 @@
       },
       "min": 475.99,
       "max": 921.6,
-      "avg": 659.0902127659575,
+      "avg": 664.2966666666666,
       "median": 659.99
     },
     "aon-ugreen-dxp4800-plus": {
-      "n": 73,
+      "n": 76,
       "cur": 407.28,
       "curObs": {
         "component_id": "aon-ugreen-dxp4800-plus",
@@ -802,11 +802,11 @@
       },
       "min": 407.28,
       "max": 1038.73,
-      "avg": 703.7087671232877,
+      "avg": 704.625394736842,
       "median": 656.99
     },
     "aon-ugreen-dxp4800-pro": {
-      "n": 60,
+      "n": 65,
       "cur": 550.0,
       "curObs": {
         "component_id": "aon-ugreen-dxp4800-pro",
@@ -831,7 +831,7 @@
       },
       "min": 550.0,
       "max": 1299.99,
-      "avg": 769.1695,
+      "avg": 774.0324615384616,
       "median": 734.99
     },
     "aon-terramaster-f4-425-pro-n305": {
@@ -864,7 +864,7 @@
       "median": 594.99
     },
     "aon-terramaster-f4-425-pro-n350": {
-      "n": 28,
+      "n": 30,
       "cur": 629.99,
       "curObs": {
         "component_id": "aon-terramaster-f4-425-pro-n350",
@@ -884,16 +884,16 @@
         "validation_version": "3.0",
         "validation_reason": "Exact current-target matcher passed",
         "query_kind": "current_exact_target",
-        "timestamp": "2026-12-22T13:53:30.513461+00:00",
+        "timestamp": "2026-12-25T13:37:07.938330+00:00",
         "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
       },
       "min": 559.99,
       "max": 799.99,
-      "avg": 731.24,
+      "avg": 730.1566666666666,
       "median": 799.99
     },
     "aon-asustor-as6804t": {
-      "n": 31,
+      "n": 33,
       "cur": 1054.8,
       "curObs": {
         "component_id": "aon-asustor-as6804t",
@@ -918,11 +918,11 @@
       },
       "min": 1054.8,
       "max": 1855.4,
-      "avg": 1544.1109677419356,
+      "avg": 1552.7524242424242,
       "median": 1517.99
     },
     "aon-qnap-ts464": {
-      "n": 93,
+      "n": 102,
       "cur": 475.0,
       "curObs": {
         "component_id": "aon-qnap-ts464",
@@ -947,8 +947,8 @@
       },
       "min": 475.0,
       "max": 1088.52,
-      "avg": 857.4670967741936,
-      "median": 849.0
+      "avg": 855.0122549019608,
+      "median": 849.23
     }
   },
   "manual_price_crossover": [
