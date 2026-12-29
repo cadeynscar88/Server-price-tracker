@@ -706,5 +706,26 @@
     "query_kind": "generic",
     "timestamp": "2026-12-25T13:36:53.266638+00:00",
     "notes": "RTX A6000 48GB + sane price"
+  },
+  {
+    "component_id": "gpu-a6000-48gb",
+    "component": "Future Heavy candidate \u2014 RTX A6000 48GB ECC",
+    "model": "Nvidia Rtx A6000 48gb Gddr6 Ecc Professional Workstation Graphics Card",
+    "condition": null,
+    "seller": "eBay - buyrefurbished",
+    "delivery": "Free delivery",
+    "retailer": "ebay",
+    "price": 4979.99,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=NVIDIA RTX A6000 48GB&prds=productid:7061030721552526924,headlineOfferDocid:7061030721552526924,imageDocid:7236617868561092779,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping",
+    "status": "verified",
+    "method": "serpapi_google_shopping",
+    "match_status": "strong",
+    "validation_version": "2.9",
+    "validation_reason": "RTX A6000 48GB + sane price",
+    "query_kind": "generic",
+    "timestamp": "2026-12-29T14:55:16.681241+00:00",
+    "notes": "RTX A6000 48GB + sane price"
   }
 ]

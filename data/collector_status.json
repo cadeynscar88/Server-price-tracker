@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T13:36:53.266638+00:00",
+  "checked_at": "2026-12-29T14:55:16.681241+00:00",
   "source": "serpapi_google_shopping",
   "searches_attempted": 6,
   "base_searches": 5,
@@ -13,8 +13,8 @@
   "check_failures": 0,
   "existing_results_revalidated": {
     "changed": 0,
-    "trusted_rows": 78,
-    "rejected_rows": 164,
+    "trusted_rows": 81,
+    "rejected_rows": 168,
     "review_rows": 2
   },
   "quota": {
@@ -23,10 +23,10 @@
     "monthly_limit": 250,
     "reserve": 10,
     "planned_budget": 240,
-    "checks_used": 174,
-    "checks_remaining_to_plan": 66,
-    "checks_remaining_absolute": 76,
-    "last_updated": "2026-12-25T13:36:53.266638+00:00",
+    "checks_used": 198,
+    "checks_remaining_to_plan": 42,
+    "checks_remaining_absolute": 52,
+    "last_updated": "2026-12-29T14:55:16.681241+00:00",
     "source": "tracker_ledger",
     "note": "Tracks SerpApi attempts made by this repository; provider-dashboard usage outside this repo is not included."
   },

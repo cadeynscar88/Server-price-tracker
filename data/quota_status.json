@@ -4,10 +4,10 @@
   "monthly_limit": 250,
   "reserve": 10,
   "planned_budget": 240,
-  "checks_used": 192,
-  "checks_remaining_to_plan": 48,
-  "checks_remaining_absolute": 58,
-  "last_updated": "2026-12-25T13:37:07.938330+00:00",
+  "checks_used": 216,
+  "checks_remaining_to_plan": 24,
+  "checks_remaining_absolute": 34,
+  "last_updated": "2026-12-29T14:55:25.685565+00:00",
   "source": "tracker_ledger",
   "note": "Tracks SerpApi attempts made by this repository; provider-dashboard usage outside this repo is not included."
 }

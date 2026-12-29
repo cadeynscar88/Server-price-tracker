@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T13:38:17.678745+00:00",
-  "last_check": "2026-12-25T13:36:53.266638+00:00",
+  "generated": "2026-12-29T14:55:50.948949+00:00",
+  "last_check": "2026-12-29T14:55:16.681241+00:00",
   "tracker_version": "3.0.0",
   "target_budget": 4000,
   "build_state_updated": "2026-09-11",
@@ -204,17 +204,17 @@
   },
   "component_price_stats": {
     "cpu-9950x3d": {
-      "n": 40,
-      "cur": 624.0,
+      "n": 42,
+      "cur": 699.0,
       "curObs": {
         "component_id": "cpu-9950x3d",
         "component": "CPU \u2014 AMD Ryzen 9 9950X3D",
         "model": "AMD Ryzen 9 9950X3D 16-Core Processor",
         "condition": null,
         "seller": "Best Buy",
-        "delivery": "Free delivery by Sun",
+        "delivery": "Free delivery by Thu",
         "retailer": "bestbuy",
-        "price": 624.0,
+        "price": 699.0,
         "currency": "USD",
         "source_url": "https://www.google.com/search?ibp=oshop&q=AMD Ryzen 9 9950X3D Best Buy&prds=catalogid:2741003527512259676,productid:16314624667684979506,headlineOfferDocid:11835633588355975649,imageDocid:2809400649772013778,rds:PC_4534263217469639897|PROD_PC_4534263217469639897,gpcid:4534263217469639897,mid:576462917347228142,pvt:hg&hl=en&gl=us&udm=28",
         "availability": "Shown in Google Shopping",
@@ -224,12 +224,12 @@
         "validation_version": "2.9",
         "validation_reason": "exact 9950X3D + sane price",
         "query_kind": "retailer_fallback",
-        "timestamp": "2026-12-25T13:36:53.266638+00:00",
+        "timestamp": "2026-12-29T14:55:16.681241+00:00",
         "notes": "exact 9950X3D + sane price"
       },
       "min": 583.55,
       "max": 748.99,
-      "avg": 667.21325,
+      "avg": 668.7504761904762,
       "median": 699.0
     },
     "motherboard-taichi-white": null,
@@ -603,7 +603,7 @@
       "median": 7999.99
     },
     "gpu-a6000-48gb": {
-      "n": 29,
+      "n": 30,
       "cur": 4979.99,
       "curObs": {
         "component_id": "gpu-a6000-48gb",
@@ -623,16 +623,16 @@
         "validation_version": "2.9",
         "validation_reason": "RTX A6000 48GB + sane price",
         "query_kind": "generic",
-        "timestamp": "2026-12-25T13:36:53.266638+00:00",
+        "timestamp": "2026-12-29T14:55:16.681241+00:00",
         "notes": "RTX A6000 48GB + sane price"
       },
       "min": 3900.0,
       "max": 7150.0,
-      "avg": 5340.504137931034,
+      "avg": 5328.486999999999,
       "median": 4979.99
     },
     "gpu-pro6000-blackwell-96gb": {
-      "n": 30,
+      "n": 32,
       "cur": 11025.8,
       "curObs": {
         "component_id": "gpu-pro6000-blackwell-96gb",
@@ -657,11 +657,11 @@
       },
       "min": 11025.8,
       "max": 15000.0,
-      "avg": 13731.526333333333,
+      "avg": 13810.774374999999,
       "median": 14799.99
     },
     "aon-minisforum-n5-ryzen7-255": {
-      "n": 17,
+      "n": 18,
       "cur": 649.99,
       "curObs": {
         "component_id": "aon-minisforum-n5-ryzen7-255",
@@ -681,16 +681,16 @@
         "validation_version": "3.0",
         "validation_reason": "Exact current-target matcher passed",
         "query_kind": "current_exact_target",
-        "timestamp": "2026-12-22T13:53:30.513461+00:00",
+        "timestamp": "2026-12-29T14:55:25.685565+00:00",
         "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
       },
       "min": 429.0,
       "max": 1049.75,
-      "avg": 710.1658823529411,
+      "avg": 706.8227777777778,
       "median": 667.87
     },
     "aon-minisforum-n5-air-ryzen7-255": {
-      "n": 47,
+      "n": 48,
       "cur": 490.0,
       "curObs": {
         "component_id": "aon-minisforum-n5-air-ryzen7-255",
@@ -715,11 +715,11 @@
       },
       "min": 490.0,
       "max": 752.07,
-      "avg": 590.2827659574468,
+      "avg": 588.714375,
       "median": 535.0
     },
     "aon-minisforum-n5-pro-hx370": {
-      "n": 50,
+      "n": 54,
       "cur": 830.0,
       "curObs": {
         "component_id": "aon-minisforum-n5-pro-hx370",
@@ -744,11 +744,11 @@
       },
       "min": 830.0,
       "max": 1879.0,
-      "avg": 1153.3762,
+      "avg": 1166.747037037037,
       "median": 994.0
     },
     "aon-ugreen-dxp4800-gt": {
-      "n": 51,
+      "n": 55,
       "cur": 527.99,
       "curObs": {
         "component_id": "aon-ugreen-dxp4800-gt",
@@ -773,11 +773,11 @@
       },
       "min": 475.99,
       "max": 921.6,
-      "avg": 664.2966666666666,
+      "avg": 672.2183636363636,
       "median": 659.99
     },
     "aon-ugreen-dxp4800-plus": {
-      "n": 76,
+      "n": 83,
       "cur": 407.28,
       "curObs": {
         "component_id": "aon-ugreen-dxp4800-plus",
@@ -802,11 +802,11 @@
       },
       "min": 407.28,
       "max": 1038.73,
-      "avg": 704.625394736842,
+      "avg": 711.3862650602409,
       "median": 656.99
     },
     "aon-ugreen-dxp4800-pro": {
-      "n": 65,
+      "n": 71,
       "cur": 550.0,
       "curObs": {
         "component_id": "aon-ugreen-dxp4800-pro",
@@ -831,8 +831,8 @@
       },
       "min": 550.0,
       "max": 1299.99,
-      "avg": 774.0324615384616,
-      "median": 734.99
+      "avg": 787.1429577464789,
+      "median": 754.99
     },
     "aon-terramaster-f4-425-pro-n305": {
       "n": 11,
@@ -864,7 +864,7 @@
       "median": 594.99
     },
     "aon-terramaster-f4-425-pro-n350": {
-      "n": 30,
+      "n": 32,
       "cur": 629.99,
       "curObs": {
         "component_id": "aon-terramaster-f4-425-pro-n350",
@@ -884,16 +884,16 @@
         "validation_version": "3.0",
         "validation_reason": "Exact current-target matcher passed",
         "query_kind": "current_exact_target",
-        "timestamp": "2026-12-25T13:37:07.938330+00:00",
+        "timestamp": "2026-12-29T14:55:25.685565+00:00",
         "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
       },
       "min": 559.99,
       "max": 799.99,
-      "avg": 730.1566666666666,
+      "avg": 729.20875,
       "median": 799.99
     },
     "aon-asustor-as6804t": {
-      "n": 33,
+      "n": 35,
       "cur": 1054.8,
       "curObs": {
         "component_id": "aon-asustor-as6804t",
@@ -918,23 +918,23 @@
       },
       "min": 1054.8,
       "max": 1855.4,
-      "avg": 1552.7524242424242,
+      "avg": 1560.4062857142858,
       "median": 1517.99
     },
     "aon-qnap-ts464": {
-      "n": 102,
-      "cur": 475.0,
+      "n": 112,
+      "cur": 639.0,
       "curObs": {
         "component_id": "aon-qnap-ts464",
         "component": "Always-on candidate \u2014 QNAP TS-464",
-        "model": "QNAP TS-464-8G-US 4 Bay Desktop NAS Intel Quad-core Processor",
+        "model": "QNAP TS-464-8G NAS",
         "condition": null,
-        "seller": "eBay",
-        "delivery": "Free delivery",
-        "retailer": "ebay",
-        "price": 475.0,
+        "seller": "B&H Photo-Video-Audio",
+        "delivery": "Free delivery by Thu",
+        "retailer": "bh",
+        "price": 639.0,
         "currency": "USD",
-        "source_url": "https://www.google.com/search?ibp=oshop&q=QNAP TS-464 4-Bay NAS&prds=catalogid:2943668601042691949,productid:1023519205008156950,headlineOfferDocid:1130161674046358954,imageDocid:13090292947192161243,rds:PC_5236053637147918744|PROD_PC_5236053637147918744,gpcid:6280848284757408220,pvt:hg&hl=en&gl=us&udm=28",
+        "source_url": "https://www.google.com/search?ibp=oshop&q=QNAP TS-464 4-Bay NAS&prds=catalogid:12528242832456674759,productid:12283817139144939161,headlineOfferDocid:9153377318683794959,imageDocid:4474152608299097273,rds:PC_2814969357096999722|PROD_PC_2814969357096999722,gpcid:2814969357096999722,mid:576462576716593509,pvt:hg&hl=en&gl=us&udm=28",
         "availability": "Shown in Google Shopping; live retailer verification still required before purchase",
         "status": "verified",
         "method": "serpapi_current_targets",
@@ -942,13 +942,13 @@
         "validation_version": "3.0",
         "validation_reason": "Exact current-target matcher passed",
         "query_kind": "current_exact_target",
-        "timestamp": "2026-12-18T12:34:30.324752+00:00",
+        "timestamp": "2026-12-29T14:55:25.685565+00:00",
         "notes": "Graph observation only. Confirm the live retailer page before BUY/BUY NOW."
       },
       "min": 475.0,
       "max": 1088.52,
-      "avg": 855.0122549019608,
-      "median": 849.23
+      "avg": 857.639732142857,
+      "median": 856.655
     }
   },
   "manual_price_crossover": [
