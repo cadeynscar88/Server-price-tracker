@@ -921,5 +921,26 @@
     "query_kind": "generic",
     "timestamp": "2026-12-29T14:55:16.681241+00:00",
     "notes": "required exact-model terms missing"
+  },
+  {
+    "component_id": "cooler-hydroshift-ii",
+    "component": "AIO \u2014 Lian Li HydroShift II OLED Curved 360TL White",
+    "model": "Lian Li HydroShift LCD 360S AIO Cooler",
+    "condition": null,
+    "seller": "Newegg.com - BTE Outlet",
+    "delivery": "Free delivery",
+    "retailer": "newegg",
+    "price": 233.67,
+    "currency": "USD",
+    "source_url": "https://www.google.com/search?ibp=oshop&q=Lian Li HydroShift II OLED Curved 360TL White HS2OLDC36TW&prds=catalogid:7682310514310547895,productid:12511331698427200691,headlineOfferDocid:2906940585160937496,imageDocid:14822642653213909423,rds:PC_3138539194468326267|PROD_PC_3138539194468326267,gpcid:3138539194468326267,mid:576462567989062737,pvt:hg&hl=en&gl=us&udm=28",
+    "availability": "Shown in Google Shopping",
+    "status": "rejected",
+    "method": "serpapi_google_shopping",
+    "match_status": "rejected",
+    "validation_version": "2.9",
+    "validation_reason": "required exact-model terms missing",
+    "query_kind": "generic",
+    "timestamp": "2027-01-01T14:52:24.421300+00:00",
+    "notes": "required exact-model terms missing"
   }
 ]
